@@ -132,10 +132,18 @@ export function Leaderboard() {
 
               <div className="bg-secondary p-4 rounded border border-border">
                 <h4 className="font-medium text-sm mb-2">Add an expression</h4>
-                <p className="text-xs text-muted-foreground mb-4">
-                  Submit your favorite LaTeX expressions (or send a PR)
-                </p>
-
+                  <p className="text-xs text-muted-foreground mb-4">
+                    Submit your favorite LaTeX expressions (or send a{" "}
+                    <a
+                      href="https://github.com/JaidenRatti/type-latex"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline hover:text-foreground transition-colors"
+                    >
+                      PR
+                    </a>
+                    )
+                  </p>
                 <div data-tf-live="01JDZXFXSAFAEF7R6ZHJJX9ZQ5"></div>
                 <Script
                   src="//embed.typeform.com/next/embed.js"
