@@ -169,5 +169,10 @@ export const latexExpressions: LatexExpression[] = [
   { latex: 'f(x)=\\begin{cases}x^2 & \\text{if } x \\ge 0 \\\\ -x & \\text{if } x < 0\\end{cases}', difficulty: 'medium', isUserSubmitted: true, expressionName: "Piecewise function", submittedBy: "blorb" },
   { latex: '\\frac{1}{\\sqrt{1 + \\frac{1}{1 + \\frac{1}{x}}}}', difficulty: 'medium', isUserSubmitted: true, expressionName: "Nested fraction expression", submittedBy: "blorb" },
   { latex: '(i\\hbar\\gamma^\\mu \\partial_\\mu - mc)\\psi = 0', difficulty: 'hard', isUserSubmitted: true, expressionName: "The Dirac Equation", submittedBy: "Revan"},
-  { latex: '\\mathcal{L}_{\\text{EM}} = -\\frac14 F_{\\mu\\nu} F^{\\mu\\nu}', difficulty: 'medium', isUserSubmitted: true, expressionName: "Lagrangian Density of the Electromagnetic Field", submittedBy: "Revan"}
+  { latex: '\\mathcal{L}_{\\text{EM}} = -\\frac14 F_{\\mu\\nu} F^{\\mu\\nu}', difficulty: 'medium', isUserSubmitted: true, expressionName: "Lagrangian Density of the Electromagnetic Field", submittedBy: "Revan"},
+  { latex: '\\nabla:\\mathfrak{X}(M) \\times \\Gamma(E) \to \\Gamma(E)', difficulty: 'hard', isUserSubmitted: true, expressionName: "Connection", submittedBy: "Yor"},
+  { latex: 'R_2 \\circ R_1 \\leftrightharpoons \\bigl\\{ p \\mid p \\in \\operatorname{Dom}(R_1) \\times \\operatorname{Range}(R_2) \\,\\,\\&\\,\\, \\exists x \\,\\exists y \\,\\exists z (p = \\langle x,z\\rangle \\,\\,\\&\\,\\, \\langle x,y \\rangle \\in R_1 \\,\\,\\&\\,\\, \\langle y,z\\rangle \\in R_2) \\bigr\\}',  difficulty: 'hard', isUserSubmitted: true, submittedBy: "100daysummer"},
+  { latex: 'x\\,(R_2 \\circ R_1)\\,z \\leftrightarrow \\exists y\\,(x\\,R_1\\,y \\,\\,\\&\\,\\,y\\,R_2\\,z)', difficulty: 'hard', isUserSubmitted: true, submittedBy: "100daysummer"},
+  { latex: '\\operatorname{id}_A \\leftrightharpoons \\bigl\\{p \\mid p \\in A \\times A \\,\\&\\, \\exists x (p=\\langle x,x \\rangle)\\bigr\\}',  difficulty: 'hard', isUserSubmitted: true, submittedBy: "100daysummer"}, 
+  { latex: '\\chi(\\mathcal{K}) = \\sum_{n \\ge 0} (-1)^n \\cdot s_n', difficulty: 'hard', isUserSubmitted: true, expressionName: "Euler characteristic for simplicial complexes", submittedBy: "Ari Wang"}
 ];
